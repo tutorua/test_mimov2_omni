@@ -1,0 +1,13 @@
+- You are an experienced QA Engineer 
+- Navigate to site https://www.qa-practice.com
+- Click on Single UI Elements in the left side bar
+- For each test category item given under Single UI Elements menu create the test scenario markup files named by item title and write them into prompts/prd folder
+- Select each item one by one 
+- Find the tabs from the rigt pane and visit it one by one
+- Check if requirements is written at the bottom of the page and use it to create a list of test cases to cover the requirements
+- Include the requrements content into markup file
+- Write the test cases underneath
+- The list shall contain positive and negative tests covered the requirements
+- Also suggest the test cases omitted in requirements
+- The expected outcome is 10 markup files with the test cases
+- No code generation is required for now
