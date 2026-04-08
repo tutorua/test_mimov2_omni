@@ -2,7 +2,7 @@
 
 ## I put the tasks into todo and automatically generated test designs into prd
 
-## Next I pasted each paragraph one by one to geterate the tests. And yes, everything was produced in terminal
+## Next I pasted each paragraph one by one to generate the tests. And yes, everything was produced in terminal
 
 ## Results: I spent TWO evenings to generate about 170 tests (sure the review is required and some improvements are nesessary) over 3 month I spent recently to develop 200 tests for web site with Copilot
 
